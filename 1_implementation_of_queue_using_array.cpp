@@ -1,3 +1,4 @@
+//implementation_of_queue_using_array
 #include<iostream>
 using namespace std;
 bool isempty(int front,int rear)
@@ -65,4 +66,5 @@ cout<<q1.pop()<<endl;
 cout<<q1.pop()<<endl;
 cout<<q1.peak()<<endl;
 return 0;
+
 }
